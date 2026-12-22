@@ -1,0 +1,326 @@
+/* ========================================
+   GreenVille - Facility Detail Page Styles
+   Tema ungu tua
+   ======================================== */
+
+.facility-hero {
+    position: relative;
+    height: 380px;
+    overflow: hidden;
+}
+
+.facility-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.facility-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(10, 6, 18, 0.95) 0%, rgba(109, 40, 217, 0.35) 100%);
+    display: flex;
+    align-items: flex-end;
+    padding: 3rem 0;
+}
+
+.facility-hero-content {
+    color: var(--text-dark);
+}
+
+.facility-hero-icon {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.facility-hero-content h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.facility-hero-content p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    max-width: 600px;
+}
+
+.facility-detail {
+    padding: 3rem 0 4rem;
+}
+
+.detail-back {
+    display: inline-flex;
+    align-items: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+    transition: color var(--transition);
+}
+
+.detail-back:hover {
+    color: var(--accent);
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.detail-main {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 2rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.detail-main h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.detail-main p {
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.detail-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.detail-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.8rem 1rem;
+    background: rgba(139, 92, 246, 0.1);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    color: var(--text-dark);
+}
+
+.detail-feature-item span {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.detail-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.detail-gallery img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+    transition: transform var(--transition);
+}
+
+.detail-gallery img:hover {
+    transform: scale(1.03);
+}
+
+.detail-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.info-card h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.info-item .label {
+    color: var(--text-muted);
+}
+
+.info-item .value {
+    font-weight: 500;
+    color: var(--text-dark);
+    text-align: right;
+}
+
+.other-facilities {
+    padding: 3rem 0;
+    background: rgba(17, 10, 31, 0.6);
+    border-top: 1px solid var(--border-color);
+}
+
+.other-facilities .section-title {
+    margin-bottom: 2rem;
+}
+
+.other-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.other-card {
+    display: block;
+    background: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1.2rem;
+    text-align: center;
+    transition: all var(--transition);
+}
+
+.other-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-sm);
+}
+
+.other-card .facility-icon {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.other-card h4 {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+/* ========== Room Showcase ========== */
+.room-showcase {
+    margin-top: 2rem;
+}
+
+.room-showcase > p {
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.room-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    transition: all var(--transition);
+}
+
+.room-item:hover {
+    border-color: var(--primary);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.room-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.room-caption {
+    padding: 1rem 1.2rem 1.2rem;
+}
+
+.room-caption h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 0.4rem;
+}
+
+.room-caption p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.facility-summary {
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 0.5rem;
+}
+
+@media (max-width: 992px) {
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-features {
+        grid-template-columns: 1fr;
+    }
+
+    .other-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .facility-hero {
+        height: 280px;
+    }
+
+    .facility-hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .detail-gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .room-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .facility-hero-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .detail-gallery,
+    .other-grid {
+        grid-template-columns: 1fr;
+    }
+}
