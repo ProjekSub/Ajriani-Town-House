@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajriani Mazzanine Town House - Beranda</title>
+    <link rel="icon" href="Gemini_Generated_Image_cf54641cac5d2089.png" sizes="any">
+    <link rel="icon" href="Gemini_Generated_Image_cf54641cac5d2089.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="Gemini_Generated_Image_cf54641cac5d2089.png">
+    <link rel="stylesheet" href="file_style/main.css">
+    <link rel="stylesheet" href="file_style/home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><img src="Galery_img/Gemini_Generated_Image_22inui22inui22in.jpeg" alt="Logo Ajriani Mazzanine"></span>
+                <span class="logo-text">
+                    Ajriani Mazzanine
+                    <span class="logo-subtitle">TOWN HOUSE</span>
+                </span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Beranda</a></li>
+                <li><a href="#video-profil" class="nav-link">Video Profil</a></li>
+                <li><a href="#promosi" class="nav-link">Promosi</a></li>
+                <li><a href="#fasilitas" class="nav-link">Fasilitas</a></li>
+                <li><a href="#tatanan-rumah" class="nav-link">Tatanan Rumah</a></li>
+                <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                <li><a href="#kontak" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-banner">
+            <img src="Galery_img/WhatsApp Image 2026-10-08 at 14.32.15.jpeg" alt="Ajriani Mazzanine Town House">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">Perumahan Syariah & Lingkungan Asri</span>
+                <h1>Hunian Nyaman di Bogor dengan Fasilitas Lengkap</h1>
+                <p>Ajriani Mazzanine Town House hadir sebagai pilihan hunian strategis di Bogor — dekat pusat kota, akses mudah ke Puncak, dengan unit rumah rapi, fasilitas lengkap, dan harga terjangkau.</p>
+                <div class="hero-buttons">
+                    <a href="#promosi" class="btn btn-primary">Lihat Promosi</a>
+                    <a href="#fasilitas" class="btn btn-outline">Jelajahi Fasilitas</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="profile-video" id="video-profil">
+        <div class="container">
+            <h2 class="section-title">Video Profil Kawasan</h2>
+            <p class="section-subtitle">Lihat suasana lingkungan, akses kawasan, dan konsep hunian Ajriani Mazzanine Town House</p>
+            <div class="profile-video-card">
+                <div class="profile-video-frame">
+                    <video
+                        controls
+                        preload="metadata"
+                        playsinline
+                        poster="Galery_img/rumahDepan1.jpeg"
+                    >
+                        <source src="video/WhatsApp Video 2026-12-22 at 09.57.21.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung pemutaran video HTML5.
+                    </video>
+                </div>
+                <div class="profile-video-meta">
+                    <span class="layout-tag">Company Profile</span>
+                    <h3>Tur Singkat Ajriani Mazzanine Town House</h3>
+                    <p>Gambaran langsung tata ruang, kenyamanan lingkungan, serta kesiapan unit hunian di Bogor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="unit-types">
+        <div class="container">
+            <h2 class="section-title">Tipe Unit Rumah</h2>
+            <p class="section-subtitle">Dua pilihan tipe unit yang dirancang untuk kebutuhan keluarga modern</p>
+            <div class="unit-grid">
+                <div class="unit-card" data-type="tipe36">
+                    <div class="unit-icon">🏠</div>
+                    <h3>Tipe 1</h3>
+                    <p>55 m<sup>3</sup></p>
+                </div>
+                <div class="unit-card" data-type="tipe45">
+                    <div class="unit-icon">🏘️</div>
+                    <h3>Tipe 2</h3>
+                    <p>Up to 55 m<sup>3</sup></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo" id="promosi">
+        <div class="container">
+            <div class="promo-header">
+                <div>
+                    <h2 class="section-title">Promosi Spesial</h2>
+                    <p class="section-subtitle">Penawaran terbaik untuk pembelian unit rumah</p>
+                </div>
+                <div class="promo-filter">
+                    <input type="text" id="searchInput" placeholder="Cari promosi..." class="search-input">
+                    <select id="sortSelect" class="sort-select">
+                        <option value="default">Urutkan</option>
+                        <option value="price-asc">Harga: Rendah ke Tinggi</option>
+                        <option value="price-desc">Harga: Tinggi ke Rendah</option>
+                        <option value="name">Nama A-Z</option>
+                    </select>
+                </div>
+            </div>
+            <div class="promo-grid" id="promoGrid"></div>
+        </div>
+    </section>
+
+    <section class="facilities" id="fasilitas">
+        <div class="container">
+            <h2 class="section-title">Fasilitas Unit Rumah</h2>
+            <p class="section-subtitle">Setiap unit dilengkapi ruangan fungsional — kamar tidur, dapur, kamar mandi, dan ruang tamu</p>
+            <div class="facilities-grid" id="facilitiesGrid"></div>
+        </div>
+    </section>
+
+    <section class="house-layout" id="tatanan-rumah">
+        <div class="container">
+            <h2 class="section-title">Tatanan Perumahan</h2>
+            <p class="section-subtitle">Denah dan penataan unit rumah yang ergonomis untuk kenyamanan keluarga</p>
+            <div class="layout-grid">
+                <article class="layout-card">
+                    <div class="layout-image">
+                        <img src="Galery_img/denah_rumah2.jpeg" alt="Denah unit rumah">
+                    </div>
+                    <div class="layout-content">
+                        <span class="layout-tag">Denah Unit Rumah</span>
+                        <h3>Layout Rapi & Fungsional</h3>
+                        <p>Tata ruang efisien dengan kamar tidur, kamar mandi, dapur, dan ruang tamu yang terhubung nyaman. Carport untuk 1 mobil dan area taman di depan rumah.</p>
+                    </div>
+                </article>
+                <article class="layout-card layout-card-reverse">
+                    <div class="layout-image">
+                        <img src="Galery_img/denah_rumah1.jpeg" alt="Letak strategis perumahan">
+                    </div>
+                    <div class="layout-content">
+                        <span class="layout-tag">Letak Strategis</span>
+                        <h3>Posisi Unit yang Ideal</h3>
+                        <p>Perumahan berada di lokasi strategis Bogor dengan akses jalan luas, lingkungan aman, dan jarak dekat ke fasilitas umum, sekolah, serta wisata Puncak.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="tentang">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="Galery_img/rumahDepan1.jpeg" alt="Tentang Ajriani Mazzanine Town House">
+            </div>
+            <div class="about-content">
+                <h2 class="section-title">Tentang Kami</h2>
+                <p>Ajriani Mazzanine Town House adalah perumahan modern di Bogor yang dirancang untuk keluarga Indonesia. Lingkungan asri, legalitas lengkap, dan akses mudah ke pusat kota, sekolah, pusat belanja, serta wisata Puncak.</p>
+                <ul class="about-features">
+                    <li>✅ Legalitas lengkap (SHM / PPJB)</li>
+                    <li>✅ One Gate System & keamanan 24 jam</li>
+                    <li>✅ Lingkungan hijau & bebas banjir</li>
+                    <li>✅ Cicilan ringan & KPR mudah</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="kontak">
+        <div class="container">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <p class="section-subtitle">Konsultasi gratis — klik WhatsApp untuk memilih nomor sales, atau klik lokasi untuk lihat petunjuk arah</p>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                </div>
+                <div class="contact-card contact-card-clickable">
+                    <div class="contact-icon">📱</div>
+                    <h3>WhatsApp Sales</h3>
+                    <p><a href="#" class="wa-link" data-wa="Halo, saya ingin bertanya tentang Ajriani Mazzanine Town House.">Pilih nomor sales →</a></p>
+                </div>
+                <a href="#" class="contact-card contact-card-clickable location-link" data-location>
+                    <div class="contact-icon">📍</div>
+                    <h3>Lokasi</h3>
+                    <p>Bogor, Jawa Barat</p>
+                    <span class="location-hint">Klik untuk lihat petunjuk arah</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon"><img src="Galery_img/logo.jpeg" alt="Logo"></span>
+                    <span class="logo-text">
+                        Ajriani Mazzanine
+                        <span class="logo-subtitle">TOWN HOUSE</span>
+                    </span>
+                </a>
+                <p>Town house nyaman di Bogor — hunian strategis dengan fasilitas lengkap dan lingkungan asri.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="#video-profil">Video Profil</a></li>
+                    <li><a href="#promosi">Promosi</a></li>
+                    <li><a href="#fasilitas">Fasilitas</a></li>
+                    <li><a href="#tatanan-rumah">Tatanan Rumah</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Kontak</h4>
+                <ul>
+                    <li><a href="#" class="wa-link" data-wa="Halo, saya ingin bertanya tentang Ajriani Mazzanine Town House.">WhatsApp Sales</a></li>
+                    <li><a href="mailto:marketing@townhouse.id">marketing@townhouse.id</a></li>
+                    <li><a href="mailto:marketing@townhouse.id">Instagram: ajrianitownhouse</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Ajriani Mazzanine Town House. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="file_js/main.js"></script>
+    <script src="file_js/home.js"></script>
+</body>
+</html>
